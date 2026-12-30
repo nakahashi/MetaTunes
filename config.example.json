@@ -1,0 +1,24 @@
+{
+  "name": "iTunes Search API",
+  "query": "${title} ${artist}",
+  "url": "https://itunes.apple.com/search",
+  "params": {
+    "term": "${query}",
+    "country": "JP",
+    "media": "music",
+    "entity": "song",
+    "limit": 1
+  },
+  "result": "results[0]",
+  "fields": {
+    "title": "trackName",
+    "artist": "artistName",
+    "album": "collectionName",
+    "genre": "primaryGenreName",
+    "year": "releaseDate",
+    "artwork": {
+      "path": "artworkUrl100",
+      "replace": { "100x100": "600x600" }
+    }
+  }
+}
