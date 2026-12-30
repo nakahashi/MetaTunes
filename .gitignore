@@ -570,3 +570,6 @@ build/
 ### MetaTunes ###
 # APIの設定ファイル(APIキーを含むことがある)
 /config.json
+
+# 個人用の作業フォルダ
+/tmp/
